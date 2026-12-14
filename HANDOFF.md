@@ -10,7 +10,7 @@ Change these in `src/config.json`, then run `node build.mjs`.
 |---|---|---|
 | **Domain** | `specbound.site` | A registrar check on 13 Dec 2026 showed it **available** at US$1.98 for the first year. It has **not been bought**. Buy it, or give me the domain you will use. It should match the email on your AWS application. |
 | **Business email** | `hello@specbound.site` | A working value only. It must be a real mailbox on that domain. |
-| **Founders** | none | The concept names an author (Muhammed Babalola Olawale) but no founder, so the site names no one. Send names and titles and they will appear on the home page, About (`#team`), the footer and the structured data. LinkedIn URLs and photos are optional. |
+| **Founders** | Jerry Nathaniel, Founder & CEO | You named the founder; the title "Founder & CEO" is my default, so correct it if needed. The name appears on the home page, About (`#team`), the footer and the structured data. A LinkedIn URL, photo and short bio are optional; add them in `src/config.json`. |
 | **Company LinkedIn** | none | The concept could not verify `linkedin.com/company/specbound`; the suggested alternative is `specbound-ng`. Add the URL once the page exists. |
 | **Legal entity and country** | none | These are shown once provided. Until a country is set, the Terms have no governing-law clause. |
 | **Name** | Specbound | The concept found no company called Specbound, but similar names in the same field (Specset, SpecBooks). It advises a trademark check. |
